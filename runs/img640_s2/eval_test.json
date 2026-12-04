@@ -1,0 +1,28 @@
+{
+ "run": "img640_s2",
+ "weights": "runs\\img640_s2\\weights\\best.pt",
+ "split": "test",
+ "imgsz": 640,
+ "env": {
+  "python": "3.12.10",
+  "torch": "2.6.0+cu124",
+  "ultralytics": "8.4.226",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "git": "e077e8a-dirty"
+ },
+ "inputs": {
+  "weights_sha256": "e5fe943e4c2aa2daa09a775bf496e4b26892479b0a825d347ce8ef61a398d9e3",
+  "data_split_sha256": "d661d0c9c1a2eb403fb4d1af706545614e6f729a215e7b4769dcea66ec0493db",
+  "threshold": 0.2002,
+  "imgsz_override": null,
+  "device": "0",
+  "preview": false
+ },
+ "threshold": 0.2002,
+ "map50_95": 0.5160016393795044,
+ "map50": 0.7240171499907967,
+ "precision": 0.744218748382821,
+ "recall": 0.7050311738572816,
+ "n_classes_seen": 12
+}

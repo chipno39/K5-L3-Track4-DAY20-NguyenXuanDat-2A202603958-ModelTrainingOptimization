@@ -1,0 +1,33 @@
+{
+ "name": "img640_s2",
+ "model": "yolo26n.pt",
+ "schedule": "linear",
+ "decay": 0.2,
+ "lpft": 0,
+ "args": {
+  "data": "data/construction-ppe/data.yaml",
+  "epochs": 25,
+  "imgsz": 640,
+  "batch": 16,
+  "seed": 2,
+  "optimizer": "AdamW",
+  "lr0": 0.002,
+  "workers": 0,
+  "device": "0",
+  "plots": true
+ },
+ "data_sha256": "e6860af5a1cf20aaa3e658a903b946a50ec9a58fad132d3fc0665ff9ca618833",
+ "data_splits_sha256": {
+  "train": "7677c079dcfd7c845bee7016318d6496a4918a74447f9e1de679c7b743245444",
+  "val": "2184f7ad53cf8e9d81390fa6ef54b4b0ffd3ed5bc30e4f9132ee5cac6517e1e6"
+ },
+ "env": {
+  "python": "3.12.10",
+  "torch": "2.6.0+cu124",
+  "ultralytics": "8.4.226",
+  "device": "NVIDIA GeForce RTX 3050 Laptop GPU",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "git": "e077e8a-dirty"
+ },
+ "minutes": 8.27
+}
